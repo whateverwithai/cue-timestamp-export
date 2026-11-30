@@ -1,0 +1,11 @@
+1
+00:00:01,000 --> 00:00:04,250
+<i>Welcome, traveler.</i>
+
+2
+00:00:03.900 --> 00:00:05.500
+<b>The next stop</b> is Central.
+
+3
+00:00:xx,000 --> 00:00:08,000
+This cue has no dependable start time.
